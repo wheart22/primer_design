@@ -1,0 +1,4 @@
+construct_name,group_id,insert_name,order,sequence,orientation
+plasmid_A,G1,insert_alpha,1,ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG,+
+plasmid_A,G2,insert_beta_1,1,ATGCGTACGTTAGCTAGCTAGGCTAACCGGTTA,+
+plasmid_A,G2,insert_beta_2,2,GGATCCGATCGTAGCTAGCTAACCGGTTAAGCTT,+
